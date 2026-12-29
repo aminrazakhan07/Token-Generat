@@ -1,0 +1,34 @@
+// import 'package:flutter/material.dart';
+
+// class SellBatchButtons extends StatelessWidget {
+//   final int availableTokens;
+//   final void Function(int count) onSell;
+
+//   const SellBatchButtons({
+//     super.key,
+//     required this.availableTokens,
+//     required this.onSell,
+//   });
+
+//   @override
+//   Widget build(BuildContext context) {
+//     final counts = [1, 2, 3];
+//     return Row(
+//       children:
+//           counts.map((count) {
+//             final enabled = availableTokens >= count;
+//             return Expanded(
+//               child: Padding(
+//                 padding: const EdgeInsets.symmetric(horizontal: 4),
+//                 child: ElevatedButton(
+//                   onPressed: enabled ? () => onSell(count) : null,
+//                   child: Text(
+//                     availableTokens == 0 ? 'No Tokens' : 'Sell $count',
+//                   ),
+//                 ),
+//               ),
+//             );
+//           }).toList(),
+//     );
+//   }
+// }
